@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "Mining Optimization Agent",
+      "agent_id": "6999ef458878280b4925bfda",
+      "type": "single",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  ]
+}

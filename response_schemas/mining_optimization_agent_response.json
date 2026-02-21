@@ -1,0 +1,26 @@
+{
+  "agent_name": "Mining Optimization Agent",
+  "agent_id": "6999ef458878280b4925bfda",
+  "description": "Analyzes user's mining setup, current crypto market conditions, mining difficulty, and energy costs to provide automated optimization recommendations including coin selection, hash rate tuning, and profitability forecasting",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendation": "string",
+    "details": "string",
+    "action_items": [
+      "string"
+    ],
+    "market_insight": "string",
+    "profitability_note": "string"
+  },
+  "example_response": {
+    "recommendation": "The main optimization recommendation or answer",
+    "details": "Detailed explanation with supporting data and analysis",
+    "action_items": [
+      "sample string"
+    ],
+    "market_insight": "Current market conditions relevant to the query",
+    "profitability_note": "Profitability impact estimate or note"
+  }
+}
